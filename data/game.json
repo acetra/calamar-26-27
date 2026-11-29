@@ -2097,11 +2097,89 @@
           "label": "Jornada 13",
           "season": "2026/27",
           "deadline": "",
-          "picks": [],
+          "picks": [
+            {
+              "participantId": "oqkqy4du8o9",
+              "team1": "Betis",
+              "team2": "Real Suciedad",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "2gh3q3y57td",
+              "team1": "Barcelona",
+              "team2": "Betis",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "xowo4yb57td",
+              "team1": "ATM",
+              "team2": "Betis",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "1pdzgw257td",
+              "team1": "Real Madrid",
+              "team2": "ATM",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "vbs5fnuax18",
+              "team1": "Betis",
+              "team2": "Valencia",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "iwr8hfqu8o9",
+              "team1": "Betis",
+              "team2": "ATM",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "8x73bb5d8ph",
+              "team1": "Atleti",
+              "team2": "Barcelona",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "dazopf357td",
+              "team1": "Barcelona",
+              "team2": "Real Sociedad",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "73hxq56u8o9",
+              "team1": "ATM",
+              "team2": "Betis",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "9j9cfw257td",
+              "team1": "Atlético",
+              "team2": "Betis",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "jdky2t557td",
+              "team1": "Racing",
+              "team2": "Betis",
+              "result1": "",
+              "result2": ""
+            }
+          ],
           "expelled": []
         }
       ]
     }
   ],
-  "updatedAt": 1795975371202
+  "updatedAt": 1795975393770
 }
