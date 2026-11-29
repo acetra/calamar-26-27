@@ -1964,13 +1964,6 @@
               "result2": ""
             },
             {
-              "participantId": "1pdzgw257td",
-              "team1": "Athletic",
-              "team2": "Real Madrid",
-              "result1": "no_gano",
-              "result2": ""
-            },
-            {
               "participantId": "4ut04xuu8o9",
               "team1": "Osasuna",
               "team2": "Athletic",
@@ -2196,5 +2189,5 @@
       ]
     }
   ],
-  "updatedAt": 1795975548954
+  "updatedAt": 1795975554329
 }
