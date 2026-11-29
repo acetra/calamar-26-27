@@ -2151,14 +2151,14 @@
               "participantId": "dazopf357td",
               "team1": "Barcelona",
               "team2": "Real Sociedad",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
               "participantId": "73hxq56u8o9",
               "team1": "ATM",
               "team2": "Betis",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
@@ -2181,5 +2181,5 @@
       ]
     }
   ],
-  "updatedAt": 1795975412244
+  "updatedAt": 1795975414021
 }
