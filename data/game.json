@@ -2184,9 +2184,17 @@
             }
           ],
           "expelled": []
+        },
+        {
+          "id": "6lmx6c8g110",
+          "label": "Jornada 14",
+          "season": "2026/27",
+          "deadline": "",
+          "picks": [],
+          "expelled": []
         }
       ]
     }
   ],
-  "updatedAt": 1795975487605
+  "updatedAt": 1795975506933
 }
