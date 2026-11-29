@@ -2130,14 +2130,14 @@
               "participantId": "vbs5fnuax18",
               "team1": "Betis",
               "team2": "Valencia",
-              "result1": "",
+              "result1": "no_gano",
               "result2": ""
             },
             {
               "participantId": "iwr8hfqu8o9",
               "team1": "Betis",
               "team2": "ATM",
-              "result1": "",
+              "result1": "no_gano",
               "result2": ""
             },
             {
@@ -2181,5 +2181,5 @@
       ]
     }
   ],
-  "updatedAt": 1795975406367
+  "updatedAt": 1795975408774
 }
