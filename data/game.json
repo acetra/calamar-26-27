@@ -2174,6 +2174,13 @@
               "team2": "Betis",
               "result1": "gano",
               "result2": ""
+            },
+            {
+              "participantId": "4ut04xuu8o9",
+              "team1": "Real Madrid",
+              "team2": "ATM",
+              "result1": "",
+              "result2": ""
             }
           ],
           "expelled": []
@@ -2181,5 +2188,5 @@
       ]
     }
   ],
-  "updatedAt": 1795975434188
+  "updatedAt": 1795975475834
 }
