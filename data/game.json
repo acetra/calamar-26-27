@@ -2102,7 +2102,7 @@
               "participantId": "oqkqy4du8o9",
               "team1": "Betis",
               "team2": "Real Suciedad",
-              "result1": "",
+              "result1": "no_gano",
               "result2": ""
             },
             {
@@ -2181,5 +2181,5 @@
       ]
     }
   ],
-  "updatedAt": 1795975393770
+  "updatedAt": 1795975396804
 }
