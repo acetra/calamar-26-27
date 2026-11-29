@@ -2123,7 +2123,7 @@
               "participantId": "1pdzgw257td",
               "team1": "Real Madrid",
               "team2": "ATM",
-              "result1": "",
+              "result1": "no_gano",
               "result2": ""
             },
             {
@@ -2181,5 +2181,5 @@
       ]
     }
   ],
-  "updatedAt": 1795975396804
+  "updatedAt": 1795975402598
 }
