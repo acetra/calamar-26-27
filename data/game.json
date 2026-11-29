@@ -1952,7 +1952,7 @@
       "jornadas": [
         {
           "id": "qpzz9dmr98x",
-          "label": "Jornada 12",
+          "label": "Jornada 13",
           "season": "2026/27",
           "deadline": "",
           "picks": [
@@ -2189,5 +2189,5 @@
       ]
     }
   ],
-  "updatedAt": 1795975595696
+  "updatedAt": 1795975609009
 }
