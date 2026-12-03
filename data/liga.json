@@ -1,11 +1,11 @@
 {
-  "generatedAt": 1796208203700,
+  "generatedAt": 1796309921364,
   "jornadas": [
     {
       "id": "md-19",
       "matchday": 19,
       "label": "Jornada 19",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Athletic",
@@ -73,7 +73,7 @@
       "id": "md-20",
       "matchday": 20,
       "label": "Jornada 20",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Málaga",
@@ -141,7 +141,7 @@
       "id": "md-21",
       "matchday": 21,
       "label": "Jornada 21",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Real Madrid",
@@ -209,7 +209,7 @@
       "id": "md-22",
       "matchday": 22,
       "label": "Jornada 22",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Real Betis",
@@ -277,19 +277,19 @@
       "id": "md-23",
       "matchday": 23,
       "label": "Jornada 23",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Real Sociedad",
           "team2": "Real Madrid",
-          "extra": "mié, 02 dic, 19:00",
-          "raw": "mié, 02 dic, 19:00 Real Sociedad - Real Madrid"
+          "extra": "0-4",
+          "raw": "Real Sociedad 0-4 Real Madrid"
         },
         {
           "team1": "Barça",
           "team2": "Atleti",
-          "extra": "mié, 02 dic, 21:30",
-          "raw": "mié, 02 dic, 21:30 Barça - Atleti"
+          "extra": "2-1",
+          "raw": "Barça 2-1 Atleti"
         },
         {
           "team1": "Athletic",
@@ -345,7 +345,7 @@
       "id": "md-24",
       "matchday": 24,
       "label": "Jornada 24",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Sevilla FC",
@@ -413,7 +413,7 @@
       "id": "md-25",
       "matchday": 25,
       "label": "Jornada 25",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Alavés",
@@ -481,7 +481,7 @@
       "id": "md-26",
       "matchday": 26,
       "label": "Jornada 26",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Celta",
@@ -549,7 +549,7 @@
       "id": "md-27",
       "matchday": 27,
       "label": "Jornada 27",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Barça",
@@ -617,7 +617,7 @@
       "id": "md-28",
       "matchday": 28,
       "label": "Jornada 28",
-      "updatedAt": 1796208203700,
+      "updatedAt": 1796309921364,
       "matches": [
         {
           "team1": "Osasuna",
@@ -683,43 +683,43 @@
     }
   ],
   "clasificacion": {
-    "updatedAt": 1796208203700,
+    "updatedAt": 1796309921364,
     "rows": [
       {
         "pos": 1,
         "name": "Barça",
-        "pj": 14,
-        "g": 13,
+        "pj": 15,
+        "g": 14,
         "e": 0,
         "p": 1,
-        "gf": 56,
-        "gc": 16,
-        "dg": 40,
-        "pts": 39
+        "gf": 58,
+        "gc": 17,
+        "dg": 41,
+        "pts": 42
       },
       {
         "pos": 2,
-        "name": "Atleti",
-        "pj": 14,
-        "g": 11,
-        "e": 1,
-        "p": 2,
-        "gf": 29,
-        "gc": 12,
-        "dg": 17,
-        "pts": 34
+        "name": "Real Madrid",
+        "pj": 15,
+        "g": 12,
+        "e": 0,
+        "p": 3,
+        "gf": 38,
+        "gc": 13,
+        "dg": 25,
+        "pts": 36
       },
       {
         "pos": 3,
-        "name": "Real Madrid",
-        "pj": 14,
+        "name": "Atleti",
+        "pj": 15,
         "g": 11,
-        "e": 0,
+        "e": 1,
         "p": 3,
-        "gf": 34,
-        "gc": 13,
-        "dg": 21,
-        "pts": 33
+        "gf": 30,
+        "gc": 14,
+        "dg": 16,
+        "pts": 34
       },
       {
         "pos": 4,
@@ -748,13 +748,13 @@
       {
         "pos": 6,
         "name": "Real Sociedad",
-        "pj": 14,
+        "pj": 15,
         "g": 7,
         "e": 1,
-        "p": 6,
+        "p": 7,
         "gf": 25,
-        "gc": 27,
-        "dg": -2,
+        "gc": 31,
+        "dg": -6,
         "pts": 22
       },
       {
