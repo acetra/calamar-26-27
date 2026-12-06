@@ -1,11 +1,11 @@
 {
-  "generatedAt": 1796541488795,
+  "generatedAt": 1796588499579,
   "jornadas": [
     {
       "id": "md-19",
       "matchday": 19,
       "label": "Jornada 19",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Athletic",
@@ -73,7 +73,7 @@
       "id": "md-20",
       "matchday": 20,
       "label": "Jornada 20",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Málaga",
@@ -141,7 +141,7 @@
       "id": "md-21",
       "matchday": 21,
       "label": "Jornada 21",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Real Madrid",
@@ -209,7 +209,7 @@
       "id": "md-22",
       "matchday": 22,
       "label": "Jornada 22",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Real Betis",
@@ -277,7 +277,7 @@
       "id": "md-23",
       "matchday": 23,
       "label": "Jornada 23",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Real Sociedad",
@@ -345,7 +345,7 @@
       "id": "md-24",
       "matchday": 24,
       "label": "Jornada 24",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Sevilla FC",
@@ -413,7 +413,7 @@
       "id": "md-25",
       "matchday": 25,
       "label": "Jornada 25",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Alavés",
@@ -481,7 +481,7 @@
       "id": "md-26",
       "matchday": 26,
       "label": "Jornada 26",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Celta",
@@ -549,7 +549,7 @@
       "id": "md-27",
       "matchday": 27,
       "label": "Jornada 27",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Barça",
@@ -617,7 +617,7 @@
       "id": "md-28",
       "matchday": 28,
       "label": "Jornada 28",
-      "updatedAt": 1796541488795,
+      "updatedAt": 1796588499579,
       "matches": [
         {
           "team1": "Osasuna",
@@ -683,7 +683,7 @@
     }
   ],
   "clasificacion": {
-    "updatedAt": 1796541488795,
+    "updatedAt": 1796588499579,
     "rows": [
       {
         "pos": 1,
@@ -700,37 +700,37 @@
       {
         "pos": 2,
         "name": "Real Madrid",
-        "pj": 15,
+        "pj": 16,
         "g": 12,
-        "e": 0,
+        "e": 1,
         "p": 3,
-        "gf": 38,
-        "gc": 13,
+        "gf": 39,
+        "gc": 14,
         "dg": 25,
-        "pts": 36
+        "pts": 37
       },
       {
         "pos": 3,
         "name": "Atleti",
-        "pj": 15,
-        "g": 11,
+        "pj": 16,
+        "g": 12,
         "e": 1,
         "p": 3,
-        "gf": 30,
+        "gf": 31,
         "gc": 14,
-        "dg": 16,
-        "pts": 34
+        "dg": 17,
+        "pts": 37
       },
       {
         "pos": 4,
         "name": "Real Betis",
-        "pj": 14,
+        "pj": 15,
         "g": 8,
         "e": 3,
-        "p": 3,
+        "p": 4,
         "gf": 21,
-        "gc": 17,
-        "dg": 4,
+        "gc": 18,
+        "dg": 3,
         "pts": 27
       },
       {
@@ -771,6 +771,18 @@
       },
       {
         "pos": 8,
+        "name": "Athletic",
+        "pj": 14,
+        "g": 5,
+        "e": 5,
+        "p": 4,
+        "gf": 20,
+        "gc": 16,
+        "dg": 4,
+        "pts": 20
+      },
+      {
+        "pos": 9,
         "name": "Alavés",
         "pj": 15,
         "g": 5,
@@ -782,7 +794,7 @@
         "pts": 20
       },
       {
-        "pos": 9,
+        "pos": 10,
         "name": "Santander",
         "pj": 15,
         "g": 6,
@@ -794,19 +806,19 @@
         "pts": 20
       },
       {
-        "pos": 10,
-        "name": "Athletic",
-        "pj": 13,
+        "pos": 11,
+        "name": "Osasuna",
+        "pj": 15,
         "g": 5,
         "e": 4,
-        "p": 4,
-        "gf": 19,
-        "gc": 15,
-        "dg": 4,
+        "p": 6,
+        "gf": 16,
+        "gc": 24,
+        "dg": -8,
         "pts": 19
       },
       {
-        "pos": 11,
+        "pos": 12,
         "name": "Deportivo",
         "pj": 15,
         "g": 4,
@@ -818,7 +830,7 @@
         "pts": 18
       },
       {
-        "pos": 12,
+        "pos": 13,
         "name": "Rayo Vallecano",
         "pj": 14,
         "g": 5,
@@ -830,7 +842,7 @@
         "pts": 18
       },
       {
-        "pos": 13,
+        "pos": 14,
         "name": "Espanyol",
         "pj": 15,
         "g": 4,
@@ -842,19 +854,19 @@
         "pts": 17
       },
       {
-        "pos": 14,
-        "name": "Osasuna",
-        "pj": 14,
+        "pos": 15,
+        "name": "Valencia",
+        "pj": 15,
         "g": 4,
         "e": 4,
-        "p": 6,
-        "gf": 14,
-        "gc": 24,
-        "dg": -10,
+        "p": 7,
+        "gf": 13,
+        "gc": 21,
+        "dg": -8,
         "pts": 16
       },
       {
-        "pos": 15,
+        "pos": 16,
         "name": "Celta",
         "pj": 15,
         "g": 2,
@@ -866,27 +878,15 @@
         "pts": 13
       },
       {
-        "pos": 16,
-        "name": "Valencia",
-        "pj": 14,
-        "g": 3,
-        "e": 4,
-        "p": 7,
-        "gf": 10,
-        "gc": 21,
-        "dg": -11,
-        "pts": 13
-      },
-      {
         "pos": 17,
         "name": "Getafe",
-        "pj": 14,
+        "pj": 15,
         "g": 3,
         "e": 4,
-        "p": 7,
+        "p": 8,
         "gf": 8,
-        "gc": 21,
-        "dg": -13,
+        "gc": 24,
+        "dg": -16,
         "pts": 13
       },
       {
@@ -904,13 +904,13 @@
       {
         "pos": 19,
         "name": "Elche",
-        "pj": 14,
+        "pj": 15,
         "g": 2,
         "e": 5,
-        "p": 7,
+        "p": 8,
         "gf": 17,
-        "gc": 24,
-        "dg": -7,
+        "gc": 26,
+        "dg": -9,
         "pts": 11
       },
       {
