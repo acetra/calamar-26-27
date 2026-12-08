@@ -2235,9 +2235,17 @@
             }
           ],
           "expelled": []
+        },
+        {
+          "id": "pytta6zqmbx",
+          "label": "Jornada 16",
+          "season": "2026/27",
+          "deadline": "",
+          "picks": [],
+          "expelled": []
         }
       ]
     }
   ],
-  "updatedAt": 1796741859956
+  "updatedAt": 1796741906192
 }
