@@ -2183,11 +2183,61 @@
           "label": "Jornada 15",
           "season": "2026/27",
           "deadline": "",
-          "picks": [],
+          "picks": [
+            {
+              "participantId": "xowo4yb57td",
+              "team1": "Sevilla",
+              "team2": "Barcelona",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "2gh3q3y57td",
+              "team1": "Sevilla",
+              "team2": "Osasuna",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "9j9cfw257td",
+              "team1": "Sevilla",
+              "team2": "Villarreal",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "jdky2t557td",
+              "team1": "Barcelona",
+              "team2": "Real Madrid",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "8x73bb5d8ph",
+              "team1": "Barcelona",
+              "team2": "Sevilla",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "73hxq56u8o9",
+              "team1": "Barcelona",
+              "team2": "Sevilla",
+              "result1": "",
+              "result2": ""
+            },
+            {
+              "participantId": "dazopf357td",
+              "team1": "Sevilla",
+              "team2": "Osasuna",
+              "result1": "",
+              "result2": ""
+            }
+          ],
           "expelled": []
         }
       ]
     }
   ],
-  "updatedAt": 1796741807432
+  "updatedAt": 1796741844367
 }
