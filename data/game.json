@@ -2188,21 +2188,21 @@
               "participantId": "xowo4yb57td",
               "team1": "Sevilla",
               "team2": "Barcelona",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
               "participantId": "2gh3q3y57td",
               "team1": "Sevilla",
               "team2": "Osasuna",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
               "participantId": "9j9cfw257td",
               "team1": "Sevilla",
               "team2": "Villarreal",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
@@ -2239,5 +2239,5 @@
       ]
     }
   ],
-  "updatedAt": 1796741844367
+  "updatedAt": 1796741850567
 }
