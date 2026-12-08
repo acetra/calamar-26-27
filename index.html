@@ -618,13 +618,19 @@ function findSimilarParticipants(name){
     return n.length>=5 && editDistance1(pn,n);
   });
 }
-function ensureParticipant(name){
+function ensureParticipant(name, opts){
   let p = findParticipantByName(name);
   if(!p){
-    const similar = findSimilarParticipants(name);
-    for(const sp of similar){
-      if(confirm(`"${name.trim()}" se parece a "${sp.name}", que ya existe.\n\n¿Es la misma persona? (Aceptar = usar a "${sp.name}"; Cancelar = crear un jugador nuevo)`)){
-        return sp;
+    // En altas masivas (pegar lista) se omite el confirm(): con muchos nombres a la vez,
+    // uno de estos avisos por cada parecido encadenaría varios diálogos bloqueantes
+    // seguidos. Ahí el aviso se muestra ya en la vista previa (ver rosterPreviewHTML),
+    // así el admin puede corregir el nombre con calma antes de confirmar el alta.
+    if(!opts || opts.interactive!==false){
+      const similar = findSimilarParticipants(name);
+      for(const sp of similar){
+        if(confirm(`"${name.trim()}" se parece a "${sp.name}", que ya existe.\n\n¿Es la misma persona? (Aceptar = usar a "${sp.name}"; Cancelar = crear un jugador nuevo)`)){
+          return sp;
+        }
       }
     }
     p = {id: uid(), name: name.trim()}; state.participants.push(p);
@@ -979,12 +985,16 @@ function rosterPreviewHTML(rows, ed){
   return `
     <div class="section-h" style="margin:14px 2px 8px"><span class="mk">△</span><span class="tag">Revisa antes de confirmar</span><span class="line"></span></div>
     <div id="rosterRows">
-      ${rows.map((r,i)=>`
+      ${rows.map((r,i)=>{
+        const similar = findSimilarParticipants(r.name);
+        return `
         <div class="previewrow roster" data-i="${i}">
           <input type="text" value="${esc(r.name)}" data-f="name" placeholder="Nombre jugador">
           <label style="display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-soft)"><input type="checkbox" data-f="paid" ${r.paid?"checked":""}> Pagado</label>
           <button class="btn sm danger" data-act="dropRosterRow">Quitar</button>
-        </div>`).join("")}
+        </div>
+        ${similar.length? `<p class="muted" style="margin:-4px 0 8px;font-size:12px">⚠ Se parece a ${similar.map(s=>`"${esc(s.name)}"`).join(", ")}, que ya existe. Si es la misma persona, corrige el nombre arriba para que coincida exactamente.</p>` : ""}`;
+      }).join("")}
     </div>
     <div class="btnrow" style="margin-top:8px"><button class="btn primary sm" id="confirmRoster">Añadir ${rows.length} jugadores a la edición ${ed.number}</button></div>
   `;
@@ -1003,7 +1013,7 @@ function wireRosterPreview(ed){
         paid: row.querySelector('[data-f="paid"]').checked,
       })).filter(r=>r.name);
       rows.forEach(r=>{
-        const p = ensureParticipant(r.name);
+        const p = ensureParticipant(r.name, {interactive:false});
         const existing = ed.participants.find(ep=>ep.participantId===p.id);
         if(existing){ existing.pagado = r.paid; }
         else { ed.participants.push({participantId:p.id, pagado:r.paid, cuota: suggestedCuota(p.id, ed), note:""}); }
