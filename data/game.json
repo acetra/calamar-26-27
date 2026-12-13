@@ -2236,14 +2236,14 @@
               "participantId": "jdky2t557td",
               "team1": "Atlético de Madrid",
               "team2": "Betis",
-              "result1": "",
+              "result1": "no_gano",
               "result2": ""
             },
             {
               "participantId": "9j9cfw257td",
               "team1": "Barcelona",
               "team2": "Betis",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
@@ -2273,5 +2273,5 @@
       ]
     }
   ],
-  "updatedAt": 1797190711704
+  "updatedAt": 1797190713450
 }
