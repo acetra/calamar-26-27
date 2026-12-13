@@ -2250,7 +2250,7 @@
               "participantId": "dazopf357td",
               "team1": "Real Sociedad",
               "team2": "Barcelona",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
@@ -2273,5 +2273,5 @@
       ]
     }
   ],
-  "updatedAt": 1797190715273
+  "updatedAt": 1797190717149
 }
