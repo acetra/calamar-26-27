@@ -2257,7 +2257,7 @@
               "participantId": "2gh3q3y57td",
               "team1": "Atlético Madrid",
               "team2": "Villarreal",
-              "result1": "",
+              "result1": "no_gano",
               "result2": ""
             },
             {
@@ -2273,5 +2273,5 @@
       ]
     }
   ],
-  "updatedAt": 1797190717149
+  "updatedAt": 1797190719212
 }
