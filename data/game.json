@@ -2229,7 +2229,7 @@
               "participantId": "7xu7mha57td",
               "team1": "Betis",
               "team2": "Real Sociedad",
-              "result1": "",
+              "result1": "no_gano",
               "result2": ""
             },
             {
@@ -2273,5 +2273,5 @@
       ]
     }
   ],
-  "updatedAt": 1797190709388
+  "updatedAt": 1797190711704
 }
