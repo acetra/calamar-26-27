@@ -2269,9 +2269,17 @@
             }
           ],
           "expelled": []
+        },
+        {
+          "id": "frdkgazzezd",
+          "label": "Jornada 17",
+          "season": "2026/27",
+          "deadline": "",
+          "picks": [],
+          "expelled": []
         }
       ]
     }
   ],
-  "updatedAt": 1797190724268
+  "updatedAt": 1797190773951
 }
