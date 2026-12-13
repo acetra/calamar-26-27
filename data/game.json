@@ -2222,7 +2222,7 @@
               "participantId": "xowo4yb57td",
               "team1": "Real Sociedad",
               "team2": "Barcelona",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
@@ -2273,5 +2273,5 @@
       ]
     }
   ],
-  "updatedAt": 1797190699833
+  "updatedAt": 1797190709388
 }
