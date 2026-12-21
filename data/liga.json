@@ -1,11 +1,11 @@
 {
-  "generatedAt": 1797830461081,
+  "generatedAt": 1797886805814,
   "jornadas": [
     {
       "id": "md-19",
       "matchday": 19,
       "label": "Jornada 19",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Elche",
@@ -73,7 +73,7 @@
       "id": "md-20",
       "matchday": 20,
       "label": "Jornada 20",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Málaga",
@@ -141,7 +141,7 @@
       "id": "md-21",
       "matchday": 21,
       "label": "Jornada 21",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Real Madrid",
@@ -209,7 +209,7 @@
       "id": "md-22",
       "matchday": 22,
       "label": "Jornada 22",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Real Betis",
@@ -277,7 +277,7 @@
       "id": "md-23",
       "matchday": 23,
       "label": "Jornada 23",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Real Sociedad",
@@ -345,7 +345,7 @@
       "id": "md-24",
       "matchday": 24,
       "label": "Jornada 24",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Sevilla FC",
@@ -413,7 +413,7 @@
       "id": "md-25",
       "matchday": 25,
       "label": "Jornada 25",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Alavés",
@@ -481,7 +481,7 @@
       "id": "md-26",
       "matchday": 26,
       "label": "Jornada 26",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Celta",
@@ -549,7 +549,7 @@
       "id": "md-27",
       "matchday": 27,
       "label": "Jornada 27",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Barça",
@@ -617,7 +617,7 @@
       "id": "md-28",
       "matchday": 28,
       "label": "Jornada 28",
-      "updatedAt": 1797830461081,
+      "updatedAt": 1797886805814,
       "matches": [
         {
           "team1": "Osasuna",
@@ -683,7 +683,7 @@
     }
   ],
   "clasificacion": {
-    "updatedAt": 1797830461081,
+    "updatedAt": 1797886805814,
     "rows": [
       {
         "pos": 1,
@@ -724,14 +724,14 @@
       {
         "pos": 4,
         "name": "Real Betis",
-        "pj": 16,
-        "g": 9,
+        "pj": 17,
+        "g": 10,
         "e": 4,
         "p": 3,
-        "gf": 28,
+        "gf": 29,
         "gc": 23,
-        "dg": 5,
-        "pts": 31
+        "dg": 6,
+        "pts": 34
       },
       {
         "pos": 5,
@@ -772,13 +772,13 @@
       {
         "pos": 8,
         "name": "Athletic",
-        "pj": 16,
+        "pj": 17,
         "g": 6,
         "e": 6,
-        "p": 4,
+        "p": 5,
         "gf": 26,
-        "gc": 17,
-        "dg": 9,
+        "gc": 18,
+        "dg": 8,
         "pts": 24
       },
       {
