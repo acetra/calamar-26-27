@@ -2294,7 +2294,7 @@
               "participantId": "8x73bb5d8ph",
               "team1": "Alavés",
               "team2": "Sevilla",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             }
           ],
@@ -2303,5 +2303,5 @@
       ]
     }
   ],
-  "updatedAt": 1798117124969
+  "updatedAt": 1798117127288
 }
