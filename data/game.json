@@ -2287,7 +2287,7 @@
               "participantId": "9j9cfw257td",
               "team1": "Rayo",
               "team2": "Sevilla",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
@@ -2303,5 +2303,5 @@
       ]
     }
   ],
-  "updatedAt": 1798117122641
+  "updatedAt": 1798117124969
 }
