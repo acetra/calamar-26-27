@@ -2280,7 +2280,7 @@
               "participantId": "xowo4yb57td",
               "team1": "Barcelona",
               "team2": "Rayo",
-              "result1": "",
+              "result1": "gano",
               "result2": ""
             },
             {
@@ -2303,5 +2303,5 @@
       ]
     }
   ],
-  "updatedAt": 1798117114327
+  "updatedAt": 1798117122641
 }
