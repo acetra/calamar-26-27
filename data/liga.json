@@ -1,11 +1,11 @@
 {
-  "generatedAt": 1798527405325,
+  "generatedAt": 1798573937805,
   "jornadas": [
     {
       "id": "md-19",
       "matchday": 19,
       "label": "Jornada 19",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Elche",
@@ -73,67 +73,67 @@
       "id": "md-20",
       "matchday": 20,
       "label": "Jornada 20",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
-          "team1": "Málaga",
-          "team2": "Real Madrid",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Málaga - Real Madrid"
-        },
-        {
-          "team1": "Barça",
-          "team2": "Elche",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Barça - Elche"
+          "team1": "Levante",
+          "team2": "Espanyol",
+          "extra": "vie, 15 ene, 21:00",
+          "raw": "vie, 15 ene, 21:00 Levante - Espanyol"
         },
         {
           "team1": "Villarreal",
           "team2": "Alavés",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Villarreal - Alavés"
-        },
-        {
-          "team1": "Santander",
-          "team2": "Osasuna",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Santander - Osasuna"
-        },
-        {
-          "team1": "Levante",
-          "team2": "Espanyol",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Levante - Espanyol"
-        },
-        {
-          "team1": "Celta",
-          "team2": "Valencia",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Celta - Valencia"
-        },
-        {
-          "team1": "Getafe",
-          "team2": "Athletic",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Getafe - Athletic"
-        },
-        {
-          "team1": "Rayo Vallecano",
-          "team2": "Sevilla FC",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Rayo Vallecano - Sevilla FC"
-        },
-        {
-          "team1": "Real Betis",
-          "team2": "Deportivo",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Real Betis - Deportivo"
+          "extra": "sáb, 16 ene, 14:00",
+          "raw": "sáb, 16 ene, 14:00 Villarreal - Alavés"
         },
         {
           "team1": "Atleti",
           "team2": "Real Sociedad",
-          "extra": "dom, 17 ene, 01:00",
-          "raw": "dom, 17 ene, 01:00 Atleti - Real Sociedad"
+          "extra": "sáb, 16 ene, 16:15",
+          "raw": "sáb, 16 ene, 16:15 Atleti - Real Sociedad"
+        },
+        {
+          "team1": "Real Betis",
+          "team2": "Deportivo",
+          "extra": "sáb, 16 ene, 18:30",
+          "raw": "sáb, 16 ene, 18:30 Real Betis - Deportivo"
+        },
+        {
+          "team1": "Málaga",
+          "team2": "Real Madrid",
+          "extra": "sáb, 16 ene, 21:00",
+          "raw": "sáb, 16 ene, 21:00 Málaga - Real Madrid"
+        },
+        {
+          "team1": "Getafe",
+          "team2": "Athletic",
+          "extra": "dom, 17 ene, 14:00",
+          "raw": "dom, 17 ene, 14:00 Getafe - Athletic"
+        },
+        {
+          "team1": "Barça",
+          "team2": "Elche",
+          "extra": "dom, 17 ene, 16:15",
+          "raw": "dom, 17 ene, 16:15 Barça - Elche"
+        },
+        {
+          "team1": "Rayo Vallecano",
+          "team2": "Sevilla FC",
+          "extra": "dom, 17 ene, 18:30",
+          "raw": "dom, 17 ene, 18:30 Rayo Vallecano - Sevilla FC"
+        },
+        {
+          "team1": "Celta",
+          "team2": "Valencia",
+          "extra": "dom, 17 ene, 21:00",
+          "raw": "dom, 17 ene, 21:00 Celta - Valencia"
+        },
+        {
+          "team1": "Santander",
+          "team2": "Osasuna",
+          "extra": "lun, 18 ene, 21:00",
+          "raw": "lun, 18 ene, 21:00 Santander - Osasuna"
         }
       ]
     },
@@ -141,7 +141,7 @@
       "id": "md-21",
       "matchday": 21,
       "label": "Jornada 21",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Real Madrid",
@@ -209,7 +209,7 @@
       "id": "md-22",
       "matchday": 22,
       "label": "Jornada 22",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Real Betis",
@@ -277,7 +277,7 @@
       "id": "md-23",
       "matchday": 23,
       "label": "Jornada 23",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Real Sociedad",
@@ -345,7 +345,7 @@
       "id": "md-24",
       "matchday": 24,
       "label": "Jornada 24",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Sevilla FC",
@@ -413,7 +413,7 @@
       "id": "md-25",
       "matchday": 25,
       "label": "Jornada 25",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Alavés",
@@ -481,7 +481,7 @@
       "id": "md-26",
       "matchday": 26,
       "label": "Jornada 26",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Celta",
@@ -549,7 +549,7 @@
       "id": "md-27",
       "matchday": 27,
       "label": "Jornada 27",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Barça",
@@ -617,7 +617,7 @@
       "id": "md-28",
       "matchday": 28,
       "label": "Jornada 28",
-      "updatedAt": 1798527405325,
+      "updatedAt": 1798573937805,
       "matches": [
         {
           "team1": "Osasuna",
@@ -683,7 +683,7 @@
     }
   ],
   "clasificacion": {
-    "updatedAt": 1798527405325,
+    "updatedAt": 1798573937805,
     "rows": [
       {
         "pos": 1,
